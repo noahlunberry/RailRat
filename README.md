@@ -2,7 +2,7 @@
 
 [![RailRat lidar scan on real track](https://img.youtube.com/vi/EzvamZzDntU/maxresdefault.jpg)](https://www.youtube.com/watch?v=EzvamZzDntU)
 
-^Clickable video!
+### Clickable video above!
 
 RailRat is an autonomous railroad inspection device designed to bridge the gap between track geometry cars and ATGMS systems. It will traverse along standard-gauge (4 foot, 8.5 inches) railroad, scanning the rails with a rotating 2D LiDAR.  Any anomalies will be reported, along with their GPS location and the severity of the defect(s). Reports will be networked to a central server in real time as defects are detected. 
 
@@ -60,13 +60,15 @@ RailRat is an autonomous railroad inspection device designed to bridge the gap b
 - Motor driver functionality has been integrated. It and its code was verified with o-scope readings.
 - The battery has been connected to the build, supplying 12V to the motor and motor driver.
 - The battery, motor, motor driver, and mechanical cart were integrated to perform movement tests on train tracks.
-- The LiDAR sensor's spin and data transmit functionalities have been verified via the vendor's provided app.
+- The LiDAR sensor's spin and data transmit functionalities have been verified with real railroad scans. A visualizer was created for visual analysis.
 
 
 ## Known Bugs
-- There is no 5V supply for the STM32.
-- The STM32 has not yet been integrated with the LiDAR sensor.
-
+- Several device drivers are still in progress, including GPS and motor encoder.
+  - NMEA sentence parsing underway.
+  - Motor encoder driver testing has not been done.
+- LiDAR data processing algorithm is incomplete.
+- Hardware is integrated on breadboard(s). A daughterboard will replace this.
 
 
 ## Hardware/Components Used
