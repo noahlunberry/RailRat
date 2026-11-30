@@ -12,7 +12,7 @@
 		(in_pos_files yes)
 		(duplicate_pin_numbers_are_jumpers no)
 		(property "Reference" "U"
-			(at 12.7 4.318 0)
+			(at 15.494 3.81 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -23,7 +23,7 @@
 			)
 		)
 		(property "Value" "IAM-20680"
-			(at 12.7 1.778 0)
+			(at 20.828 1.27 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -34,7 +34,7 @@
 			)
 		)
 		(property "Footprint" "IAM-20680_IVS"
-			(at -8.636 0 0)
+			(at 28.194 -23.876 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -46,7 +46,7 @@
 			)
 		)
 		(property "Datasheet" "IAM-20680"
-			(at -8.382 -2.286 0)
+			(at 28.448 -26.162 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(hide yes)
@@ -115,7 +115,7 @@
 			)
 			(polyline
 				(pts
-					(xy 0 -27.94) (xy 25.4 -27.94)
+					(xy 0 -27.94) (xy 20.32 -27.94)
 				)
 				(stroke
 					(width 0.127)
@@ -127,7 +127,7 @@
 			)
 			(polyline
 				(pts
-					(xy 25.4 0) (xy 0 0)
+					(xy 20.32 0) (xy 0 0)
 				)
 				(stroke
 					(width 0.127)
@@ -139,7 +139,7 @@
 			)
 			(polyline
 				(pts
-					(xy 25.4 -27.94) (xy 25.4 0)
+					(xy 20.32 -27.94) (xy 20.32 0)
 				)
 				(stroke
 					(width 0.127)
@@ -152,7 +152,7 @@
 		)
 		(symbol "IAM-20680_1_1"
 			(pin power_in line
-				(at -7.62 -5.08 0)
+				(at 7.62 7.62 270)
 				(length 7.62)
 				(name "VDDIO"
 					(effects
@@ -161,7 +161,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "1"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -179,7 +179,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "2"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -197,7 +197,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "3"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -215,7 +215,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "4"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -233,7 +233,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "5"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -242,7 +242,7 @@
 				)
 			)
 			(pin output line
-				(at -7.62 -17.78 0)
+				(at 27.94 -12.7 180)
 				(length 7.62)
 				(name "INT"
 					(effects
@@ -251,7 +251,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "6"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -260,7 +260,7 @@
 				)
 			)
 			(pin no_connect line
-				(at -7.62 -20.32 0)
+				(at 27.94 -10.16 180)
 				(length 7.62)
 				(name "RESV"
 					(effects
@@ -269,7 +269,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "7"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -278,7 +278,7 @@
 				)
 			)
 			(pin input line
-				(at -7.62 -22.86 0)
+				(at -7.62 -17.78 0)
 				(length 7.62)
 				(name "FSYNC"
 					(effects
@@ -287,7 +287,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "8"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -296,25 +296,7 @@
 				)
 			)
 			(pin power_in line
-				(at 33.02 -5.08 180)
-				(length 7.62)
-				(name "VDD"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_out line
-				(at 33.02 -7.62 180)
+				(at 3.81 -35.56 90)
 				(length 7.62)
 				(name "RESV"
 					(effects
@@ -323,7 +305,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "9"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -331,17 +313,17 @@
 					)
 				)
 			)
-			(pin output line
-				(at 33.02 -10.16 180)
+			(pin power_in line
+				(at 6.35 -35.56 90)
 				(length 7.62)
-				(name "REGOUT"
+				(name "RESV"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
+				(number "10"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -349,8 +331,44 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 33.02 -12.7 180)
+			(pin power_in line
+				(at 8.89 -35.56 90)
+				(length 7.62)
+				(name "RESV"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "11"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 11.43 -35.56 90)
+				(length 7.62)
+				(name "RESV"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "12"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 13.97 -35.56 90)
 				(length 7.62)
 				(name "GND"
 					(effects
@@ -359,7 +377,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "13"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -367,8 +385,26 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 33.02 -15.24 180)
+			(pin output line
+				(at 12.7 7.62 270)
+				(length 7.62)
+				(name "REGOUT"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+				(number "14"
+					(effects
+						(font
+							(size 1.27 1.27)
+						)
+					)
+				)
+			)
+			(pin power_in line
+				(at 16.51 -35.56 90)
 				(length 7.62)
 				(name "RESV"
 					(effects
@@ -377,7 +413,7 @@
 						)
 					)
 				)
-				(number ""
+				(number "15"
 					(effects
 						(font
 							(size 1.27 1.27)
@@ -385,53 +421,17 @@
 					)
 				)
 			)
-			(pin power_out line
-				(at 33.02 -17.78 180)
+			(pin power_in line
+				(at 10.16 7.62 270)
 				(length 7.62)
-				(name "RESV"
+				(name "VDD"
 					(effects
 						(font
 							(size 1.27 1.27)
 						)
 					)
 				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_out line
-				(at 33.02 -20.32 180)
-				(length 7.62)
-				(name "RESV"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-			)
-			(pin power_out line
-				(at 33.02 -22.86 180)
-				(length 7.62)
-				(name "RESV"
-					(effects
-						(font
-							(size 1.27 1.27)
-						)
-					)
-				)
-				(number ""
+				(number "16"
 					(effects
 						(font
 							(size 1.27 1.27)

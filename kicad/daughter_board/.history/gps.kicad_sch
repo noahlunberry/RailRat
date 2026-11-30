@@ -6764,7 +6764,7 @@
 		)
 	)
 	(image
-		(at 46.99 47.625)
+		(at 48.26 150.495)
 		(uuid "b86e8e72-ae3f-4cc2-a4c6-a403d3109d4a")
 		(data "iVBORw0KGgoAAAANSUhEUgAAAvwAAAL6CAIAAADFYxXFAAAAA3NCSVQICAjb4U/gAAAgAElEQVR4"
 			"nOzdB3gUZdc38Olbskl2k1CS0AwgICACAmLBgkhTLNhQsVIERMFOExBQH0WKqGBDFJFHFFFApYl0"
@@ -9455,6 +9455,94 @@
 				(justify left)
 			)
 		)
+	)
+	(hierarchical_label "GPS_SAFEn"
+		(shape input)
+		(at 26.67 20.32 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "26a4baf9-b2f1-44c4-88b5-51ba8b0288ba")
+	)
+	(hierarchical_label "GPS_SDA"
+		(shape bidirectional)
+		(at 26.67 27.94 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "5f00b17d-c5e8-4def-b846-a3e286875051")
+	)
+	(hierarchical_label "PPS"
+		(shape output)
+		(at 26.67 35.56 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "66321681-6b08-446d-ab48-fdf0e3428d4c")
+	)
+	(hierarchical_label "GPS_SCL"
+		(shape input)
+		(at 26.67 25.4 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "7e7431d9-979f-463e-8ed5-6e43a1e9a25b")
+	)
+	(hierarchical_label "GPS_RX"
+		(shape input)
+		(at 26.67 33.02 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "aa15f5cc-bdb0-44f6-acb9-3508566a971d")
+	)
+	(hierarchical_label "GPS_RSTn"
+		(shape input)
+		(at 26.67 17.78 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "d7d35070-2d36-486d-8db4-1909f87ca21d")
+	)
+	(hierarchical_label "GPS_TX"
+		(shape output)
+		(at 26.67 30.48 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "dab04d1d-1cd7-428a-81ef-4b74b0d3a36d")
+	)
+	(hierarchical_label "GPS_INT"
+		(shape input)
+		(at 26.67 22.86 180)
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+			(justify right)
+		)
+		(uuid "f611d2a7-9996-4b3a-af07-bf34022dbb17")
 	)
 	(symbol
 		(lib_id "Connector_Generic:Conn_01x06")

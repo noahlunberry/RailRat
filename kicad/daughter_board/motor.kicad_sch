@@ -286,7 +286,7 @@
 	)
 	(symbol
 		(lib_id "RailRat:1705540")
-		(at 97.79 100.33 0)
+		(at 129.54 97.79 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -296,7 +296,7 @@
 		(dnp no)
 		(uuid "daf4bce0-53af-4e0e-8dc4-0942409d6136")
 		(property "Reference" "J1"
-			(at 101.6 95.25 0)
+			(at 133.35 92.71 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -307,7 +307,7 @@
 			)
 		)
 		(property "Value" "1705540"
-			(at 101.6 97.79 0)
+			(at 133.35 95.25 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -318,7 +318,7 @@
 			)
 		)
 		(property "Footprint" "RailRat:Phoenix_Contact_TermBlock_01x02"
-			(at 96.52 109.474 0)
+			(at 128.27 106.934 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -330,7 +330,7 @@
 			)
 		)
 		(property "Datasheet" "1705540"
-			(at 97.79 111.252 0)
+			(at 129.54 108.712 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -342,7 +342,7 @@
 			)
 		)
 		(property "Description" ""
-			(at 97.79 100.33 0)
+			(at 129.54 97.79 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
