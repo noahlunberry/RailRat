@@ -38,7 +38,7 @@ RailRat is an autonomous railroad inspection device designed to bridge the gap b
 ### Communication
 - LiDAR &harr; STM32 over UART (115200 baud) using Slamtec's RPLIDAR protocol.
 - IMU &harr; STM32 over I2C
-- GPS &harr; STM32 over UART (NMEA).
+- GPS &harr; STM32 over UART (NMEA RMC sentences).
 - STM32 controls the motor driver with PWM (speed) and GPIO (direction). It reads the motor encoder to calculate distance traveled and current velocity.
 - The firmware subsystems run as separate Embassy asynchronous tasks connected by channels. LiDAR spins use a double buffer: one fills while the other is processed.
 - Cart communicates with the ground station over an LTE-M cellular network. The ground station writes defects to a CSV and can send a stop command.
@@ -65,7 +65,7 @@ RailRat is an autonomous railroad inspection device designed to bridge the gap b
 
 ## Known Bugs
 - Several device drivers are still in progress, including GPS and motor encoder.
-  - NMEA sentence parsing underway.
+  - NMEA RMC sentence parsing underway.
   - Motor encoder driver testing has not been done.
 - LiDAR data processing algorithm is incomplete.
 - Hardware is integrated on breadboard(s). A daughterboard will replace this.
