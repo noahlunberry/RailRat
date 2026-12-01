@@ -34,6 +34,7 @@ RailRat is an autonomous railroad inspection device designed to bridge the gap b
 - Data collection and processing will be done on the RailRat cart by the STM32.
 - The STM32 will collect data from the peripherals, with the IMU and LiDAR being used for railroad anomaly detection.
 - If an anomaly is detected, it will send the inspection data to the persistent state via the LTE-M cellular network.
+- Sensors and peripherals will be connected by a daughter/breakout board for the Beta build.
 
 ### Communication
 - LiDAR &harr; STM32 over UART (115200 baud) using Slamtec's RPLIDAR protocol.
@@ -70,13 +71,14 @@ RailRat is an autonomous railroad inspection device designed to bridge the gap b
 - LiDAR data processing algorithm is incomplete.
 - Hardware is integrated on breadboard(s). A daughterboard will replace this.
 
-
 ## Hardware/Components Used
 
 ### Navigation & Power Supply
 - JGB37-520 motor with built-in encoders.
 - L298N motor driver.
 - Might Max 12V 7Ah battery.
+- Power step-down circuits - **TBD**
+  - These will either be dedicated circuits on the daughter board or just pre-built buck boards from a company like Adafruit.
 
 ### Microcontroller
 - STM32F439ZI Nucleo-144 development board.
@@ -84,6 +86,6 @@ RailRat is an autonomous railroad inspection device designed to bridge the gap b
 ### Sensors & Daughterboard Components
 - RPLIDAR A1M8 LiDAR sensor.
 - IAM-20680 IMU.
-- SAM-M10Q GPS with a SparkFun breakout.
+- SAM-M10Q GPS on a SparkFun breakout.
 - IME-M module - **TBD**
 - MicroSD SPI breakout
