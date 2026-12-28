@@ -46,7 +46,7 @@ use railrat::{
     },
     drivers::{
         MotorDriver, 
-        Gps, 
+        SamM10q, 
         Rplidar
     },
 };
