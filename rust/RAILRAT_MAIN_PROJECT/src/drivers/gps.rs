@@ -63,7 +63,8 @@ impl SamM10q {
         loop {
             let len = self.read_line(&mut line).await?;
 
-            // If the error was that the sentence was not RMC, continue.
+            // If the error was that the sentence was not RMC, 
+            // keep reading until an RMC sentence is received.
             // Otherwise, return the error.
             match parse_nmea_rmc(&line[..len]) {
                 Err(SamM10qError::NotRmc) => continue,
