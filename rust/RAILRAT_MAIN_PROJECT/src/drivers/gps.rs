@@ -127,7 +127,7 @@ pub fn parse_nmea_rmc(input: &[u8]) -> Result<RmcFix, SamM10qError> {
 
     // Array of 13 empty strings
     let mut f = [""; 13];
-    let mut n = 0;\
+    let mut n = 0;
 
     for part in body.split(',') {
         if n < f.len() { 
