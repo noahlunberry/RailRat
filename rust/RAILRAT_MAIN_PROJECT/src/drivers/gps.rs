@@ -1,7 +1,8 @@
 use embassy_stm32::usart::{
     self,
+    Uart,
     RingBufferedUartRx,
-    UartTx
+    UartTx,
 };
 use embassy_stm32::mode::Async;
 
@@ -41,7 +42,17 @@ pub struct SamM10q {
 }
 
 impl SamM10q {
-    pub fn new(tx: UartTx<'static, Async>, rx: RingBufferedUartRx<'static>) -> Self {
+    pub fn new(
+        uart: Uart<'static, Async>,
+        rx_buffer: &'static mut [u8],
+    ) -> Self {
+        // Panic if default GPS baud can't be configured on the uC UART
+        uart.set_baudrate(SAM_M10Q_DEFAULT_BAUD).expect("9600 baud configuration failed");
+
+        let (tx, rx) = uart.split();
+        let mut rx = rx.into_ring_buffered(rx_buffer);
+        rx.start_uart();
+
         Self { tx, rx }
     }
 
