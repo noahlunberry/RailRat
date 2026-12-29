@@ -8,7 +8,7 @@ use embassy_stm32::{
 
 
 // Uses a generic timer
-pub struct MotorDriver<Timer> 
+pub struct L298N<Timer> 
 where
     Timer: GeneralInstance4Channel,
 {
@@ -17,9 +17,9 @@ where
     in2: Output<'static>,
 }
 
-impl<Timer: GeneralInstance4Channel> MotorDriver<Timer> {
+impl<Timer: GeneralInstance4Channel> L298N<Timer> {
 
-    /// Creates a new MotorDriver instance.
+    /// Creates a new L298N motor driver instance.
     /// 
     /// # Arguments
     /// 
@@ -29,14 +29,14 @@ impl<Timer: GeneralInstance4Channel> MotorDriver<Timer> {
     /// 
     /// # Returns
     /// 
-    /// - `Self` - A MotorDriver instance.
+    /// - `Self` - An L298N instance.
     /// 
     /// # Examples
     /// 
     /// ```
     /// use crate::...;
     /// 
-    /// let mut ex = MotorDriver::new(pwm, in1, in2);
+    /// let mut ex = L298N::new(pwm, in1, in2);
     /// ```
     pub fn new(
         mut pwm: SimplePwmChannel<'static, Timer>,

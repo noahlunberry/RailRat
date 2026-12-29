@@ -28,7 +28,7 @@ const QEI_COUNTS_PER_CYCLE: f32 = 4.0;
 const TICKS_PER_WHEEL_REV: f32 = PULSES_PER_MOTOR_REV * QEI_COUNTS_PER_CYCLE * GEAR_RATIO;
 
 
-pub struct MotorEncoder<Timer>
+pub struct JGB37_520B<Timer>
 where
     Timer: GeneralInstance4Channel,
 {
@@ -43,7 +43,7 @@ where
 }
 
 
-impl<Timer> MotorEncoder<Timer>
+impl<Timer> JGB37_520B<Timer>
 where
     Timer: GeneralInstance4Channel,
 {

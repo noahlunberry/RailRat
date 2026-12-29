@@ -40,7 +40,7 @@ use embassy_time::{with_timeout, Duration, Instant, Timer};
 use defmt_rtt as _;
 use panic_probe as _;
 
-use railrat::drivers::{MotorDriver, Rplidar};
+use railrat::drivers::{L298N, Rplidar};
 
 
 bind_interrupts!(struct Irqs {
@@ -125,7 +125,7 @@ async fn main(spawner: Spawner) {
     );
     let in1 = Output::new(p.PG9, Level::Low, Speed::Low);
     let in2 = Output::new(p.PG14, Level::Low, Speed::Low);
-    let mut motor = MotorDriver::new(motor_pwm.split().ch1, in1, in2);
+    let mut motor = L298N::new(motor_pwm.split().ch1, in1, in2);
     motor.brake();
 
     // Blue USER button on the Nucleo, reads high while pressed

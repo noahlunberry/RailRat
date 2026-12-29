@@ -45,7 +45,7 @@ use railrat::{
         uart::{uart_read, uart_write, UartError},
     },
     drivers::{
-        MotorDriver, 
+        L298N, 
         SamM10q, 
         Rplidar
     },
@@ -133,7 +133,7 @@ async fn main(spawner: Spawner) {
 
     //  INITIALIZE RAILRAT MODULES
 
-    let mut motor_driver = MotorDriver::new(
+    let mut motor_driver = L298N::new(
         motor_pwm,
         motor_driver_in1,
         motor_driver_in2,
