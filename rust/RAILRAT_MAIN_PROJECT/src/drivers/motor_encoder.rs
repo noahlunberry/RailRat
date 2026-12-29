@@ -23,6 +23,7 @@ const GEAR_RATIO: f32 = 56.0;
 // This number and other useful motor encoder info can be found here:
 // https://www.aslongdcmotor.com/sale-14416958-aslong-jgb37-520b-encoder-geared-motor-industrial-dc-geared-motors-960rpm.html
 const PULSES_PER_MOTOR_REV: f32 = 11.0;
+
 const QEI_COUNTS_PER_CYCLE: f32 = 4.0;
 const TICKS_PER_WHEEL_REV: f32 = PULSES_PER_MOTOR_REV * QEI_COUNTS_PER_CYCLE * GEAR_RATIO;
 
